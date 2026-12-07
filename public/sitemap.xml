@@ -2,12 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/jobs/up-police-si-recruitment-2026-27/</loc>
-    <lastmod>2026-12-06T16:56:43+05:30</lastmod>
+    <loc>http://localhost:1313/calendar/</loc>
+    <lastmod>2026-12-07T11:40:03+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/calendar/mpesb-exam-calendar-2027/</loc>
+    <lastmod>2026-12-07T11:40:03+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-07T11:40:03+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/gaon-ki-beti-yojana-2026-27/</loc>
+    <lastmod>2026-12-07T10:37:19+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/pratibha-kiran-yojana-2026-27/</loc>
+    <lastmod>2026-12-07T10:37:19+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/rpsc-ras-recruitment-2026/</loc>
+    <lastmod>2026-12-07T10:32:24+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/rssb-cet-12th-level-2026/</loc>
+    <lastmod>2026-12-07T10:31:37+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/up-police-si-recruitment-2026-27/</loc>
     <lastmod>2026-12-06T16:56:43+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -24,11 +54,6 @@
   </url><url>
     <loc>http://localhost:1313/jobs/upessc-pgt-teacher-2026/</loc>
     <lastmod>2026-12-03T10:47:58+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/jobs/rpsc-ras-recruitment-2026/</loc>
-    <lastmod>2026-12-03T10:46:35+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -157,11 +182,6 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>http://localhost:1313/calendar/</loc>
-    <lastmod>2026-11-24T16:02:48+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
     <loc>http://localhost:1313/calendar/mppsc-exam-calendar-2027/</loc>
     <lastmod>2026-11-24T16:02:48+05:30</lastmod>
     <changefreq>daily</changefreq>
@@ -184,11 +204,6 @@
   </url><url>
     <loc>http://localhost:1313/jobs/upessc-assistant-professor-2026/</loc>
     <lastmod>2026-11-24T09:38:36+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/jobs/rssb-cet-12th-level-2026/</loc>
-    <lastmod>2026-11-23T09:36:56+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -929,16 +944,6 @@
   </url><url>
     <loc>http://localhost:1313/jobs/upsc-combined-medical-services-cms-mar26/</loc>
     <lastmod>2026-09-02T09:54:17+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/pratibha-kiran-yojana-2026-27/</loc>
-    <lastmod>2026-09-01T17:09:34+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/gaon-ki-beti-yojana-2026-27/</loc>
-    <lastmod>2026-09-01T15:53:54+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
