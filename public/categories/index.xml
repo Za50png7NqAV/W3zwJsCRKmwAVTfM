@@ -6,34 +6,27 @@
     <description>Recent content in Categories on YOJNA PORTAL 2026 - Govt Schemes &amp; Sarkari Job Updates Daily</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:41:37 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:45:59 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Apprentice</title>
-      <link>http://localhost:1313/categories/apprentice/</link>
-      <pubDate>Wed, 16 Dec 2026 12:41:37 +0530</pubDate>
-      <guid>http://localhost:1313/categories/apprentice/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>ITI</title>
-      <link>http://localhost:1313/categories/iti/</link>
-      <pubDate>Wed, 16 Dec 2026 12:41:37 +0530</pubDate>
-      <guid>http://localhost:1313/categories/iti/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Railway</title>
-      <link>http://localhost:1313/categories/railway/</link>
-      <pubDate>Wed, 16 Dec 2026 12:41:37 +0530</pubDate>
-      <guid>http://localhost:1313/categories/railway/</guid>
+      <title>Bank</title>
+      <link>http://localhost:1313/categories/bank/</link>
+      <pubDate>Thu, 17 Dec 2026 12:45:59 +0530</pubDate>
+      <guid>http://localhost:1313/categories/bank/</guid>
       <description></description>
     </item>
     <item>
       <title>Graduation</title>
       <link>http://localhost:1313/categories/graduation/</link>
-      <pubDate>Sat, 28 Nov 2026 14:27:30 +0530</pubDate>
+      <pubDate>Thu, 17 Dec 2026 12:45:59 +0530</pubDate>
       <guid>http://localhost:1313/categories/graduation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Railway</title>
+      <link>http://localhost:1313/categories/railway/</link>
+      <pubDate>Sat, 28 Nov 2026 14:27:30 +0530</pubDate>
+      <guid>http://localhost:1313/categories/railway/</guid>
       <description></description>
     </item>
     <item>
@@ -51,6 +44,13 @@
       <description></description>
     </item>
     <item>
+      <title>ITI</title>
+      <link>http://localhost:1313/categories/iti/</link>
+      <pubDate>Tue, 17 Nov 2026 09:44:20 +0530</pubDate>
+      <guid>http://localhost:1313/categories/iti/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Court</title>
       <link>http://localhost:1313/categories/court/</link>
       <pubDate>Sun, 25 Oct 2026 09:51:48 +0530</pubDate>
@@ -65,10 +65,10 @@
       <description></description>
     </item>
     <item>
-      <title>Bank</title>
-      <link>http://localhost:1313/categories/bank/</link>
+      <title>Apprentice</title>
+      <link>http://localhost:1313/categories/apprentice/</link>
       <pubDate>Sat, 03 Oct 2026 11:20:25 +0530</pubDate>
-      <guid>http://localhost:1313/categories/bank/</guid>
+      <guid>http://localhost:1313/categories/apprentice/</guid>
       <description></description>
     </item>
     <item>
