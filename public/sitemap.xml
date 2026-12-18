@@ -2,32 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/categories/</loc>
-    <lastmod>2026-12-17T15:30:09+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/categories/graduation/</loc>
-    <lastmod>2026-12-17T15:30:09+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/categories/police/</loc>
-    <lastmod>2026-12-17T15:30:09+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/categories/typing/</loc>
-    <lastmod>2026-12-17T15:30:09+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/jobs/up-police-si-confidential-asi-clerk-2026/</loc>
-    <lastmod>2026-12-17T15:30:09+05:30</lastmod>
+    <loc>http://localhost:1313/jobs/upsssc-leo-recruitment-2026/</loc>
+    <lastmod>2026-12-18T12:35:18+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-18T12:35:18+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/isro-ursc-technician-driver-2026/</loc>
+    <lastmod>2026-12-18T12:33:12+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/categories/</loc>
+    <lastmod>2026-12-18T12:31:33+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/categories/graduation/</loc>
+    <lastmod>2026-12-18T12:31:33+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/categories/railway/</loc>
+    <lastmod>2026-12-18T12:31:33+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/rrb-isolated-categories-2026/</loc>
+    <lastmod>2026-12-18T12:31:33+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/rrb-station-master-2026/</loc>
+    <lastmod>2026-12-18T12:01:14+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/up-police-si-confidential-asi-clerk-2026/</loc>
     <lastmod>2026-12-17T15:30:09+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -192,16 +207,6 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>http://localhost:1313/categories/railway/</loc>
-    <lastmod>2026-11-28T14:27:30+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/jobs/rrb-station-master-2026/</loc>
-    <lastmod>2026-11-28T14:27:30+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
     <loc>http://localhost:1313/jobs/exim-bank-mt-manager-2026/</loc>
     <lastmod>2026-11-27T12:38:50+05:30</lastmod>
     <changefreq>daily</changefreq>
@@ -249,11 +254,6 @@
   </url><url>
     <loc>http://localhost:1313/jobs/upessc-assistant-professor-2026/</loc>
     <lastmod>2026-11-24T09:38:36+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/jobs/upsssc-leo-recruitment-2026/</loc>
-    <lastmod>2026-11-23T09:34:58+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -362,11 +362,6 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>http://localhost:1313/jobs/isro-ursc-technician-driver-2026/</loc>
-    <lastmod>2026-11-14T12:40:35+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
     <loc>http://localhost:1313/education/mp-board-time-table-2027/</loc>
     <lastmod>2026-11-14T09:55:55+05:30</lastmod>
     <changefreq>daily</changefreq>
@@ -439,11 +434,6 @@
   </url><url>
     <loc>http://localhost:1313/jobs/ssc-cgl-recruitment-2026/</loc>
     <lastmod>2026-11-06T11:47:50+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/jobs/rrb-isolated-categories-2026/</loc>
-    <lastmod>2026-11-06T11:38:32+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
