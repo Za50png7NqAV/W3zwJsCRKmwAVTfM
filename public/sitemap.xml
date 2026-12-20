@@ -2,27 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/categories/b.tech/</loc>
-    <lastmod>2026-12-18T15:42:35+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/categories/</loc>
-    <lastmod>2026-12-18T15:42:35+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/categories/force/</loc>
-    <lastmod>2026-12-18T15:42:35+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
     <loc>http://localhost:1313/jobs/indian-navy-10-2-b-tech-entry-july-2027/</loc>
-    <lastmod>2026-12-18T15:42:35+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/categories/navy/</loc>
     <lastmod>2026-12-18T15:42:35+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -44,6 +24,11 @@
   </url><url>
     <loc>http://localhost:1313/jobs/isro-ursc-technician-driver-2026/</loc>
     <lastmod>2026-12-18T12:33:12+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/categories/</loc>
+    <lastmod>2026-12-18T12:31:33+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -1878,6 +1863,11 @@
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/jobs/crpf-constable-tradesman-2026/</loc>
+    <lastmod>2026-05-12T10:41:33+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/categories/force/</loc>
     <lastmod>2026-05-12T10:41:33+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
