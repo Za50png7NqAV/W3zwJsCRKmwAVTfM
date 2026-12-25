@@ -3,31 +3,31 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/categories/</loc>
-    <lastmod>2026-12-25T16:24:46+05:30</lastmod>
+    <lastmod>2026-12-25T17:40:32+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/categories/company/</loc>
+    <lastmod>2026-12-25T17:40:32+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/categories/graduation/</loc>
-    <lastmod>2026-12-25T16:24:46+05:30</lastmod>
+    <lastmod>2026-12-25T17:40:32+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>http://localhost:1313/categories/mp/</loc>
-    <lastmod>2026-12-25T16:24:46+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/jobs/mppsc-sse-recruitment-2027/</loc>
-    <lastmod>2026-12-25T16:24:46+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/categories/psc/</loc>
-    <lastmod>2026-12-25T16:24:46+05:30</lastmod>
+    <loc>http://localhost:1313/jobs/uiic-assistant-recruitment-2026/</loc>
+    <lastmod>2026-12-25T17:40:32+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-25T17:40:32+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/mppsc-sse-recruitment-2027/</loc>
     <lastmod>2026-12-25T16:24:46+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
