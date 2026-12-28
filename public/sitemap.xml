@@ -2,17 +2,52 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/categories/</loc>
+    <lastmod>2026-12-28T11:16:17+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/categories/company/</loc>
+    <lastmod>2026-12-28T11:16:17+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/categories/graduation/</loc>
+    <lastmod>2026-12-28T11:16:17+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/lic-hfl-junior-assistant-2027/</loc>
+    <lastmod>2026-12-28T11:16:17+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-28T11:16:17+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/eligibility/nta-ugc-net-december-2026/</loc>
+    <lastmod>2026-12-28T10:14:59+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/upsssc-10-2-inter-level-2026/</loc>
+    <lastmod>2026-12-28T10:13:44+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/rrb-ntpc-inter-level-2026/</loc>
+    <lastmod>2026-12-28T10:12:34+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>http://localhost:1313/apprentice/</loc>
     <lastmod>2026-12-26T14:56:54+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/apprentice/rrc-wr-mumbai-apprentice-2027/</loc>
-    <lastmod>2026-12-26T14:56:54+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/</loc>
     <lastmod>2026-12-26T14:56:54+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -59,11 +94,6 @@
   </url><url>
     <loc>http://localhost:1313/jobs/sidbi-assistant-manager-2026/</loc>
     <lastmod>2026-12-22T11:49:39+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/categories/</loc>
-    <lastmod>2026-12-22T11:46:52+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -117,11 +147,6 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>http://localhost:1313/categories/graduation/</loc>
-    <lastmod>2026-12-18T12:31:33+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
     <loc>http://localhost:1313/categories/railway/</loc>
     <lastmod>2026-12-18T12:31:33+05:30</lastmod>
     <changefreq>daily</changefreq>
@@ -162,11 +187,6 @@
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>http://localhost:1313/jobs/rrb-ntpc-inter-level-2026/</loc>
-    <lastmod>2026-12-10T15:17:44+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
     <loc>http://localhost:1313/jobs/sbi-sco-rajbhasha-adhikari-2026/</loc>
     <lastmod>2026-12-08T15:10:50+05:30</lastmod>
     <changefreq>daily</changefreq>
@@ -174,11 +194,6 @@
   </url><url>
     <loc>http://localhost:1313/jobs/rrb-paramedical-2026/</loc>
     <lastmod>2026-12-08T14:24:24+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/eligibility/nta-ugc-net-december-2026/</loc>
-    <lastmod>2026-12-08T14:23:27+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -619,11 +634,6 @@
   </url><url>
     <loc>http://localhost:1313/jobs/sbi-clerk-backlog-2026/</loc>
     <lastmod>2026-10-23T09:11:20+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/jobs/upsssc-10-2-inter-level-2026/</loc>
-    <lastmod>2026-10-19T11:59:33+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
