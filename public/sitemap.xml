@@ -2,12 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/eligibility/upsssc-pet-2026/</loc>
-    <lastmod>2026-12-31T09:34:54+05:30</lastmod>
+    <loc>http://localhost:1313/admission/mp-soe-som-class-9-admission-2027-28/</loc>
+    <lastmod>2026-12-31T10:31:08+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-31T10:31:08+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/admission/nta-jeemain-session-1-2027/</loc>
+    <lastmod>2026-12-31T09:40:26+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/eligibility/upsssc-pet-2026/</loc>
     <lastmod>2026-12-31T09:34:54+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -559,11 +569,6 @@
   </url><url>
     <loc>http://localhost:1313/jobs/rites-assistant-manager-2026/</loc>
     <lastmod>2026-11-01T11:14:35+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/admission/nta-jeemain-session-1-2027/</loc>
-    <lastmod>2026-10-31T18:50:36+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
