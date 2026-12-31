@@ -2,13 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/jobs/mp-anganwadi-bharti-2027/</loc>
-    <lastmod>2026-12-30T09:27:16+05:30</lastmod>
+    <loc>http://localhost:1313/eligibility/upsssc-pet-2026/</loc>
+    <lastmod>2026-12-31T09:34:54+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-30T09:27:16+05:30</lastmod>
+    <lastmod>2026-12-31T09:34:54+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/gaon-ki-beti-yojana-2026-27/</loc>
+    <lastmod>2026-12-31T09:33:09+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/pratibha-kiran-yojana-2026-27/</loc>
+    <lastmod>2026-12-31T09:33:09+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/scholarship/</loc>
+    <lastmod>2026-12-31T09:33:09+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/mp-anganwadi-bharti-2027/</loc>
+    <lastmod>2026-12-31T09:31:32+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/mppsc-sse-recruitment-2027/</loc>
+    <lastmod>2026-12-31T09:31:32+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -89,11 +114,6 @@
   </url><url>
     <loc>http://localhost:1313/jobs/uiic-assistant-recruitment-2026/</loc>
     <lastmod>2026-12-25T17:40:32+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/jobs/mppsc-sse-recruitment-2027/</loc>
-    <lastmod>2026-12-25T16:24:46+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -224,16 +244,6 @@
   </url><url>
     <loc>http://localhost:1313/calendar/mpesb-exam-calendar-2027/</loc>
     <lastmod>2026-12-07T11:40:03+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/gaon-ki-beti-yojana-2026-27/</loc>
-    <lastmod>2026-12-07T10:37:19+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/pratibha-kiran-yojana-2026-27/</loc>
-    <lastmod>2026-12-07T10:37:19+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -539,11 +549,6 @@
   </url><url>
     <loc>http://localhost:1313/jobs/upsssc-combined-je-mechanical-2026/</loc>
     <lastmod>2026-11-03T15:30:31+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/eligibility/upsssc-pet-2026/</loc>
-    <lastmod>2026-11-03T15:24:19+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -878,11 +883,6 @@
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/azim-premji-scholarship-form-2026/</loc>
-    <lastmod>2026-09-19T16:57:14+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/scholarship/</loc>
     <lastmod>2026-09-19T16:57:14+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
