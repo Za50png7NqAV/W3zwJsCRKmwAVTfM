@@ -2,32 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/categories/12th/</loc>
+    <lastmod>2027-01-02T10:52:31+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>http://localhost:1313/categories/</loc>
-    <lastmod>2026-12-31T12:37:40+05:30</lastmod>
+    <lastmod>2027-01-02T10:52:31+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>http://localhost:1313/categories/company/</loc>
-    <lastmod>2026-12-31T12:37:40+05:30</lastmod>
+    <loc>http://localhost:1313/categories/force/</loc>
+    <lastmod>2027-01-02T10:52:31+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>http://localhost:1313/categories/iti/</loc>
-    <lastmod>2026-12-31T12:37:40+05:30</lastmod>
+    <loc>http://localhost:1313/jobs/airforce-agniveer-vayu-intake-01-2028/</loc>
+    <lastmod>2027-01-02T10:52:31+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>http://localhost:1313/categories/mp/</loc>
-    <lastmod>2026-12-31T12:37:40+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/jobs/mppgcl-no-5057-recruitment-2027/</loc>
-    <lastmod>2026-12-31T12:37:40+05:30</lastmod>
+    <loc>http://localhost:1313/categories/unmmaried/</loc>
+    <lastmod>2027-01-02T10:52:31+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/</loc>
+    <lastmod>2027-01-02T10:52:31+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/jobs/mppgcl-no-5057-recruitment-2027/</loc>
     <lastmod>2026-12-31T12:37:40+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -453,6 +458,11 @@
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/jobs/bhel-artisan-2026/</loc>
+    <lastmod>2026-11-17T09:44:20+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>http://localhost:1313/categories/iti/</loc>
     <lastmod>2026-11-17T09:44:20+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -1928,11 +1938,6 @@
     <priority>0.5</priority>
   </url><url>
     <loc>http://localhost:1313/jobs/crpf-constable-tradesman-2026/</loc>
-    <lastmod>2026-05-12T10:41:33+05:30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>http://localhost:1313/categories/force/</loc>
     <lastmod>2026-05-12T10:41:33+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
